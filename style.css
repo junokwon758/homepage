@@ -16,8 +16,7 @@ h1 { font-size: 34px; font-weight: 600; margin: 0 0 8px; }
 h2 { font-size: 21px; font-weight: 600; margin: 34px 0 8px; }
 h1 + h2 { margin-top: 22px; }
 p { margin: 0 0 10px; }
-.top { display: flex; gap: 32px; align-items: flex-start; }
-.top figure { margin: 0; flex: none; }
+.top figure { margin: 20px 0 0; }
 .top img { display: block; width: 170px; height: 212px; object-fit: cover; }
 .top figcaption { margin-top: 6px; font-size: 14px; font-style: italic; color: #666; }
 hr { border: 0; border-top: 1px solid #ccc; margin: 32px 0 0; }
@@ -27,6 +26,3 @@ li a { white-space: nowrap; }
 .edu { margin-bottom: 14px; }
 .row { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 16px; }
 footer { margin-top: 48px; font-size: 14px; color: #777; }
-@media (max-width: 560px) {
-  .top { flex-direction: column; gap: 16px; }
-}
