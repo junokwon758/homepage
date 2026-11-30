@@ -16,15 +16,6 @@ h1 { font-size: 34px; font-weight: 600; margin: 0 0 8px; }
 h2 { font-size: 21px; font-weight: 600; margin: 34px 0 8px; }
 h1 + h2 { margin-top: 22px; }
 p { margin: 0 0 10px; }
-.gallery { display: grid; grid-template-columns: 354fr 390fr; gap: 16px; align-items: start; }
-h1 + .gallery { margin-top: 22px; }
-.gallery figure { margin: 0; }
-.gallery .tall { grid-row: span 2; }
-.gallery img { display: block; width: 100%; height: auto; }
-.gallery figcaption { margin-top: 6px; font-size: 14px; font-style: italic; color: #666; }
-@media (max-width: 560px) {
-  .gallery { grid-template-columns: 167fr 171fr; gap: 12px; }
-}
 hr { border: 0; border-top: 1px solid #ccc; margin: 32px 0 0; }
 ul { margin: 0; padding-left: 22px; }
 li { margin: 5px 0; }
