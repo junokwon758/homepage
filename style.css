@@ -17,6 +17,7 @@ h2 { font-size: 21px; font-weight: 600; margin: 34px 0 8px; }
 h1 + h2 { margin-top: 22px; }
 p { margin: 0 0 10px; }
 .gallery { display: grid; grid-template-columns: 354fr 390fr; gap: 16px; align-items: start; }
+h1 + .gallery { margin-top: 22px; }
 .gallery figure { margin: 0; }
 .gallery .tall { grid-row: span 2; }
 .gallery img { display: block; width: 100%; height: auto; }
